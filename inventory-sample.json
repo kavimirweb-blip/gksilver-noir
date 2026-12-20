@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Example Plain Hoop",
+    "cat": "earrings",
+    "sub": "Hoop",
+    "price": 1299,
+    "desc": "A short, honest description of the piece.",
+    "imgs": ["https://example.com/photo-1.jpg", "https://example.com/photo-2.jpg"],
+    "gender": "women",
+    "style": "Everyday",
+    "finish": "Polished",
+    "colour": "Silver",
+    "sizes": null,
+    "stock": 12,
+    "purity": null,
+    "weight": null,
+    "giftable": true,
+    "featured": false,
+    "bestseller": false,
+    "newArrival": true,
+    "published": true
+  }
+]
